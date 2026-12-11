@@ -1,0 +1,57 @@
+{
+    "format_version":  1,
+    "target_file":  "miner.exe",
+    "target_bytes":  115027456,
+    "target_sha256":  "EA82ADC90F7EFAEA9E1EF7A156B272D16AACA67E4C52537D656A3A3047937D98",
+    "chunk_bytes":  23068672,
+    "max_volume_bytes":  24000000,
+    "compression":  "ZIP Deflate, optimal; one executable chunk per volume",
+    "volume_count":  5,
+    "volumes":  [
+                    {
+                        "index":  1,
+                        "file":  "miner.exe.part001.zip",
+                        "entry":  "miner.exe.part001",
+                        "part_bytes":  23068672,
+                        "part_sha256":  "F63AADD1285B47F38546AAAC159AC6ADB024CFB5E916013BECCAFC10EE920B2E",
+                        "volume_bytes":  23045516,
+                        "volume_sha256":  "D8D5683ECC7CBF8AC53D539811912FB855D8E392A6AB2C0A704633ADC0BF6786"
+                    },
+                    {
+                        "index":  2,
+                        "file":  "miner.exe.part002.zip",
+                        "entry":  "miner.exe.part002",
+                        "part_bytes":  23068672,
+                        "part_sha256":  "EE9138F784F8C003746A8E8D3EEC629A4BC5756B5993974EE735480F4DC854D7",
+                        "volume_bytes":  22941993,
+                        "volume_sha256":  "49870714DA1AA893BC6796AD31A40DCA127430666C196DC27E7AF100FF705997"
+                    },
+                    {
+                        "index":  3,
+                        "file":  "miner.exe.part003.zip",
+                        "entry":  "miner.exe.part003",
+                        "part_bytes":  23068672,
+                        "part_sha256":  "1AC681A730A6DE30C17BB11BB73A1309B3A2F702E789F8F5C0A063E3667EB350",
+                        "volume_bytes":  22920458,
+                        "volume_sha256":  "97859F49BC9A5DCB6273A72C0D489B48E08C5769A9E1A6280B2187F05C094DAF"
+                    },
+                    {
+                        "index":  4,
+                        "file":  "miner.exe.part004.zip",
+                        "entry":  "miner.exe.part004",
+                        "part_bytes":  23068672,
+                        "part_sha256":  "AE1965A8E3F2A52FFB1EBDE70B1D15E3BCAD53A8D09231A47AE77AC5F8FA9565",
+                        "volume_bytes":  22955861,
+                        "volume_sha256":  "E80613001AD94A8EAAF4B2E7AB9A8E232816CAE12F094446770537C3F323433C"
+                    },
+                    {
+                        "index":  5,
+                        "file":  "miner.exe.part005.zip",
+                        "entry":  "miner.exe.part005",
+                        "part_bytes":  22752768,
+                        "part_sha256":  "B30B01BB894D0BBA4A937562974A5D3D62C0E46A984827600B75FCBA0122ACEE",
+                        "volume_bytes":  22425261,
+                        "volume_sha256":  "07736CBF0D9A19D6052C947F2DD9B4957D43A58253F1928EBFBD2EBE09A6DF5D"
+                    }
+                ]
+}
