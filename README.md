@@ -1,5 +1,7 @@
 # DUCO BLE Miner - portable package
 
+I forgot to automate the com0com setup so for now its by hand sorry in adwanced.
+
 `miner.exe` is a self-extracting portable launcher. Copy this one executable into a writable destination folder and run it. It extracts the project, bundled Python runtime, pinned dependencies, AVR Miner, firmware, drivers, and documentation beside itself, opens the GUI, and begins first-run setup. After account setup it detects/configures the virtual COM pair, connects BLE, and starts the official miner only after bridge readiness checks. Later launches reuse local files. Keep the folder together when moving it.
 
 ## First-time setup
